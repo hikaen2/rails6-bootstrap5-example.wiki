@@ -7,3 +7,6 @@ Welcome to the rails6-bootstrap5-example wiki!
 - https://yarnpkg.com/
 - https://webpack.js.org/
 - https://github.com/rails/webpacker
+
+compare:
+https://github.com/hikaen2/rails6-bootstrap5-example/compare/master...feature/bootstrap
